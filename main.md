@@ -2,5 +2,5 @@
 As minhas receitas
 
 # Ingrediente 01
-Açuçar
+Açuçar e ovos
 
